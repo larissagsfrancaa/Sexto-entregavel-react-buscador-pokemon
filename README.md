@@ -2,7 +2,7 @@
 
 Projeto de estudo sobre **consumo de API** com `fetch`, `async/await`, `useEffect` e estados de loading/erro/vazio.
 
-**Repositório:** `COLE-AQUI-O-LINK-DO-SEU-GITHUB`
+**Repositório:** https://github.com/larissagsfrancaa/Sexto-entregavel-react-buscador-pokemon.git
 
 API usada: [PokeAPI](https://pokeapi.co/) (pública, sem chave).
 
@@ -56,15 +56,3 @@ O `fetch` só rejeita a Promise em **erros de rede** (sem internet, DNS, servido
 
 Sem essa checagem, o app tentaria ler como dados válidos uma resposta de erro e a interface quebraria ou ficaria sem feedback.
 
-## Como publicar no GitHub
-
-```bash
-git init
-git add .
-git commit -m "Buscador de Pokemon com PokeAPI e Tailwind"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/buscador-pokemon.git
-git push -u origin main
-```
-
-Depois, cole o link do repositório no topo deste README e na entrega.
